@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mauslyfe: The Pantry</title>
+    <style>
+        :root {
+            --ink: #4e056e;
+            --cream: #fff9e9;
+            --cheddar: hsl(50, 100%, 50%);
+            --berry: #ff8c00;
+            --leaf: #926795;
+            --paper: #f5edf7;
+            --pattern: #dfcde5;
+        }
+        * { box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            margin: 0;
+            color: var(--ink);
+            background: var(--paper) radial-gradient(var(--pattern) 0.8px, transparent 0.8px) 0 0 / 18px 18px;
+            font-family: Georgia, serif;
+        }
+        .page {
+            width: min(100% - 32px, 700px);
+            min-height: 100vh;
+            margin: auto;
+            padding: 26px 0 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .eyebrow { margin: 0 0 8px; color: var(--leaf); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.14em; text-align: center; text-transform: uppercase; }
+        h1 { margin: 0; color: var(--berry); font-size: clamp(2.8rem, 10vw, 4.5rem); font-weight: 400; line-height: 1; text-align: center; }
+        .scene {
+            width: min(100%, 560px);
+            margin: 22px auto;
+            overflow: hidden;
+            border: 2px solid var(--leaf);
+            border-radius: 8px;
+        }
+        .scene img { display: block; width: 100%; height: auto; }
+        .story { margin-top: 22px; padding: 20px 22px; border-left: 5px solid var(--cheddar); background: var(--cream); font-size: 1rem; line-height: 1.7; }
+        .story p { margin: 0; }
+        .back {
+            min-height: 52px;
+            margin: 22px auto 0;
+            padding: 12px 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--ink);
+            border-radius: 6px;
+            color: var(--ink);
+            background: var(--cheddar);
+            font-weight: 800;
+            text-decoration: none;
+        }
+        .back:hover { background: var(--berry); }
+        .back:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; }
+        .choice-list { margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .choice-list .back { margin-top: 0; }
+        @media (max-width: 520px) { .choice-list { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <p class="eyebrow">You approach the pantry</p>
+        <h1>The Pantry Shelves</h1>
+        <div class="scene">
+            <img src="moise.JPG" alt="A pantry shelf packed with snacks, cans, and jars">
+        </div>
+        <section class="story" aria-label="Story continuation">
+            <p>The pantry shelves tower above you, full of crumbly possibilities.</p>
+        </section>
+        <nav class="choice-list" aria-label="Pantry choices">
+            <a class="back" href="scramble-shelves.html">Scramble up the shelves</a>
+            <a class="back" href="scurry.html">Back down the hallway</a>
+        </nav>
+    </main>
+</body>
+</html>

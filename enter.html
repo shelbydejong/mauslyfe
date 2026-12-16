@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mauslyfe: Enter?</title>
+    <style>
+        :root {
+            --ink: #4e056e;
+            --cream: #fff9e9;
+            --cheddar: hsl(50, 100%, 50%);
+            --berry: #ff8c00;
+            --leaf: #926795;
+            --paper: #f5edf7;
+            --pattern: #dfcde5;
+        }
+        * { box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            margin: 0;
+            color: var(--ink);
+            background: var(--paper) radial-gradient(var(--pattern) 0.8px, transparent 0.8px) 0 0 / 18px 18px;
+            font-family: Georgia, serif;
+        }
+        .page {
+            width: min(100% - 32px, 700px);
+            min-height: 100vh;
+            margin: auto;
+            padding: 26px 0 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .eyebrow { margin: 0 0 8px; color: var(--leaf); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.14em; text-align: center; text-transform: uppercase; }
+        h1 { margin: 0; color: var(--berry); font-size: clamp(2.8rem, 10vw, 4.5rem); font-weight: 400; line-height: 1; text-align: center; }
+        .scene {
+            width: min(100%, 420px);
+            margin: 22px 0;
+            margin-right: auto;
+            margin-left: auto;
+            overflow: hidden;
+            border: 2px solid var(--leaf);
+            border-radius: 8px;
+        }
+        .scene img { display: block; width: 100%; height: auto; transform: scale(1.3); transform-origin: 50% 60%; }
+        .story { padding: 20px 22px; border-left: 5px solid var(--cheddar); background: var(--cream); font-size: 1rem; line-height: 1.7; }
+        .story p { margin: 0; }
+        .back {
+            min-height: 52px;
+            margin: 22px auto 0;
+            padding: 12px 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--ink);
+            border-radius: 6px;
+            color: var(--ink);
+            background: var(--cheddar);
+            font-weight: 800;
+            text-decoration: none;
+        }
+        .back:hover { background: var(--berry); }
+        .back:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <p class="eyebrow">You chose to enter</p>
+        <h1>Enter?</h1>
+        <div class="scene">
+            <img src="mauce.JPG" alt="A mouse and cheese inside a dark cabinet">
+        </div>
+        <section class="story" aria-label="Story continuation">
+            <p>you nudge the cabinet door open with your little snout, to reveal an open packet of goldfish! this is everything you could've wished for. Crackers and cheese all in one! It's a crumby dream!</p>
+        </section>
+        <a class="back" href="game.html">The end</a>
+    </main>
+</body>
+</html>
